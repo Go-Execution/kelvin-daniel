@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <path id="arcTop" d="M 256,256 m -213,0 a 213,213 0 1 1 426,0" />
+    <path id="arcBottom" d="M 256,256 m -211,0 a 211,211 0 1 0 422,0" />
+    <path id="leaf" d="M 0,0 Q 10,-7 26,0 Q 10,7 0,0 Z" fill="#8c1f15" />
+  </defs>
+
+  <!-- outer black ring -->
+  <circle cx="256" cy="256" r="256" fill="#1c1617" />
+  <circle cx="256" cy="256" r="186" fill="#faf7f2" />
+
+  <!-- ring text -->
+  <text fill="#faf7f2" font-family="Georgia, 'Times New Roman', serif" font-size="37" font-weight="bold" letter-spacing="2">
+    <textPath href="#arcTop" startOffset="50%" text-anchor="middle">KELVIN J. DANIELS, P.A.</textPath>
+  </text>
+  <text fill="#faf7f2" font-family="Georgia, 'Times New Roman', serif" font-size="36" font-weight="bold" letter-spacing="6">
+    <textPath href="#arcBottom" startOffset="50%" text-anchor="middle">ATTORNEY AT LAW</textPath>
+  </text>
+
+  <!-- laurel branch sweeping from bottom-left around the right side -->
+  <g>
+    <path d="M 115,205 A 150,150 0 0 0 335,129" fill="none" stroke="#8c1f15" stroke-width="5" />
+    <use href="#leaf" transform="translate(115.0,204.7) rotate(80.0)" />
+    <use href="#leaf" transform="translate(115.0,204.7) rotate(140.0)" />
+    <use href="#leaf" transform="translate(107.1,237.7) rotate(67.0)" />
+    <use href="#leaf" transform="translate(107.1,237.7) rotate(127.0)" />
+    <use href="#leaf" transform="translate(106.8,271.7) rotate(54.0)" />
+    <use href="#leaf" transform="translate(106.8,271.7) rotate(114.0)" />
+    <use href="#leaf" transform="translate(114.2,304.8) rotate(41.0)" />
+    <use href="#leaf" transform="translate(114.2,304.8) rotate(101.0)" />
+    <use href="#leaf" transform="translate(128.8,335.5) rotate(28.0)" />
+    <use href="#leaf" transform="translate(128.8,335.5) rotate(88.0)" />
+    <use href="#leaf" transform="translate(149.9,362.1) rotate(15.0)" />
+    <use href="#leaf" transform="translate(149.9,362.1) rotate(75.0)" />
+    <use href="#leaf" transform="translate(176.5,383.2) rotate(2.0)" />
+    <use href="#leaf" transform="translate(176.5,383.2) rotate(62.0)" />
+    <use href="#leaf" transform="translate(207.2,397.8) rotate(-11.0)" />
+    <use href="#leaf" transform="translate(207.2,397.8) rotate(49.0)" />
+    <use href="#leaf" transform="translate(240.3,405.2) rotate(-24.0)" />
+    <use href="#leaf" transform="translate(240.3,405.2) rotate(36.0)" />
+    <use href="#leaf" transform="translate(274.3,404.9) rotate(-37.0)" />
+    <use href="#leaf" transform="translate(274.3,404.9) rotate(23.0)" />
+    <use href="#leaf" transform="translate(307.3,397.0) rotate(-50.0)" />
+    <use href="#leaf" transform="translate(307.3,397.0) rotate(10.0)" />
+    <use href="#leaf" transform="translate(337.7,381.8) rotate(-63.0)" />
+    <use href="#leaf" transform="translate(337.7,381.8) rotate(-3.0)" />
+    <use href="#leaf" transform="translate(363.9,360.2) rotate(-76.0)" />
+    <use href="#leaf" transform="translate(363.9,360.2) rotate(-16.0)" />
+    <use href="#leaf" transform="translate(384.6,333.3) rotate(-89.0)" />
+    <use href="#leaf" transform="translate(384.6,333.3) rotate(-29.0)" />
+    <use href="#leaf" transform="translate(398.7,302.4) rotate(-102.0)" />
+    <use href="#leaf" transform="translate(398.7,302.4) rotate(-42.0)" />
+    <use href="#leaf" transform="translate(405.4,269.1) rotate(-115.0)" />
+    <use href="#leaf" transform="translate(405.4,269.1) rotate(-55.0)" />
+    <use href="#leaf" transform="translate(404.5,235.1) rotate(-128.0)" />
+    <use href="#leaf" transform="translate(404.5,235.1) rotate(-68.0)" />
+    <use href="#leaf" transform="translate(396.0,202.2) rotate(-141.0)" />
+    <use href="#leaf" transform="translate(396.0,202.2) rotate(-81.0)" />
+    <use href="#leaf" transform="translate(380.4,172.1) rotate(-154.0)" />
+    <use href="#leaf" transform="translate(380.4,172.1) rotate(-107.0)" />
+  </g>
+
+  <!-- scales of justice -->
+  <g stroke="#8c1f15" fill="#8c1f15">
+    <!-- pillar -->
+    <rect x="250" y="150" width="12" height="185" rx="3" stroke="none" />
+    <!-- finial -->
+    <path d="M 256,118 L 271,147 L 256,161 L 241,147 Z" stroke="none" />
+    <!-- base -->
+    <path d="M 214,348 q 42,-24 84,0 l 0,11 l -84,0 Z" stroke="none" />
+    <!-- crossbar (bowed, right side higher) -->
+    <path d="M 150,198 Q 256,156 362,184" fill="none" stroke-width="11" stroke-linecap="round" />
+    <circle cx="150" cy="198" r="8" stroke="none" />
+    <circle cx="362" cy="184" r="8" stroke="none" />
+    <!-- chains -->
+    <g stroke-width="4" fill="none">
+      <path d="M 150,198 L 116,272" />
+      <path d="M 150,198 L 184,272" />
+      <path d="M 362,184 L 330,244" />
+      <path d="M 362,184 L 394,244" />
+    </g>
+    <!-- pans -->
+    <path d="M 108,272 L 192,272 A 42,42 0 0 1 108,272 Z" stroke="none" />
+    <path d="M 322,244 L 402,244 A 40,40 0 0 1 322,244 Z" stroke="none" />
+  </g>
+
+  <!-- K and D over the pans -->
+  <text x="150" y="266" fill="#1c1617" font-family="Georgia, 'Times New Roman', serif" font-size="42" font-weight="bold" text-anchor="middle">K</text>
+  <text x="362" y="238" fill="#1c1617" font-family="Georgia, 'Times New Roman', serif" font-size="42" font-weight="bold" text-anchor="middle">D</text>
+
+  <!-- globe at the pivot -->
+  <g>
+    <circle cx="256" cy="222" r="34" fill="#faf7f2" stroke="#1c1617" stroke-width="6" />
+    <g fill="none" stroke="#1c1617" stroke-width="2.5">
+      <ellipse cx="256" cy="222" rx="15" ry="31" />
+      <path d="M 225,210 Q 256,199 287,210" />
+      <path d="M 225,234 Q 256,245 287,234" />
+    </g>
+    <path d="M 242,205 q 12,-5 19,3 q 5,7 -3,10 q -9,3 -6,10 q 3,7 -5,9 q -8,-3 -7,-12 q 1,-10 2,-20 Z" fill="#1c1617" />
+  </g>
+</svg>
